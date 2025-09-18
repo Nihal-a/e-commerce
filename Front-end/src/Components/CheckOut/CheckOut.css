@@ -1,0 +1,140 @@
+.address-box,
+.product-box,
+.promo-box {
+  width: 100%;
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid rgba(149, 149, 149, 0.633);
+}
+.address-box .head,
+.product-box .head,
+.promo-box .head {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  background-color: #e03824;
+  padding-block: 7px;
+}
+.address-box .head h5,
+.promo-box .head h5,
+.product-box .head h5 {
+  margin: 0;
+}
+.address-box .full-address,
+.product-box .full-product {
+  width: 100%;
+  padding-left: 30px;
+  padding-top: 15px;
+  min-height: 130px;
+  align-items: flex-start;
+}
+.address-box .underline,
+.product-box .underline {
+  width: 90%;
+  height: 1px;
+  border: 1px solid rgba(0, 0, 0, 0.155);
+}
+/* .address-box p {
+  padding-block: 10px;
+} */
+.add-address {
+  padding-block: 10px;
+}
+.add-address .bi-plus-circle-dotted::before {
+  font-size: 25px;
+}
+
+.addaddress-inputs {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-top: 20px;
+  /* width: 50%; */
+}
+
+.addaddress-inputs textarea {
+  width: 100%;
+  min-height: 100px;
+  border-radius: 6px;
+  padding-inline: 15px;
+  border: 1px solid rgba(0, 0, 0, 0.23);
+}
+.addaddress-inputs input {
+  width: 50%;
+  min-height: 35px;
+  border-radius: 6px;
+  padding-inline: 15px;
+  border: 1px solid rgba(0, 0, 0, 0.23);
+}
+
+.address-div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.delete-update-address {
+  padding-right: 35px;
+  display: flex;
+  gap: 20px;
+}
+.delete-update-address a {
+  text-decoration: none;
+  color: black;
+}
+.delete-update-address i {
+  cursor: pointer;
+}
+.product-box img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+}
+.product-box .image-preview {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  justify-content: baseline;
+}
+.promo-box .apply {
+  background-color: #e03824;
+  border: 1px solid #e03824;
+}
+.promo-box .buy {
+  padding-top: 20px;
+}
+.promo-box .buy button {
+  background-color: #e03824;
+  border: 1px solid #e03824;
+  border-radius: 5px;
+  padding-inline: 20px;
+}
+.promo-box input {
+  border: 1px solid rgb(228, 228, 228);
+}
+.promo-box .paymentselect {
+  padding-block: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.payment-option {
+  padding-top: 10px;
+  display: flex;
+  gap: 10px;
+  align-self: start;
+}
+.full-address .defualtadderess {
+  background-color: rgba(190, 190, 190, 0.326);
+}
+.payment-option p {
+  color: #e03824;
+}
+.promo-box .display_coupen {
+  width: 100%;
+}
+.promo-box .display_coupen .col-6 {
+  padding: 0;
+}

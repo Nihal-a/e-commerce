@@ -1,0 +1,143 @@
+/* ------------catlog-top-img-------------------------------- */
+.catalog-top-img {
+  height: 300px;
+  width: 100%;
+  margin-inline: auto;
+  border: 1px solid #f7e9daa5;
+  overflow: hidden;
+}
+.catalog-top-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  /* transition: transform 0.3s ease; */
+}
+.catalog-top-img:hover img {
+  transform: scale(1.05);
+}
+/* --------catalog-top-router--------------------------------- */
+.catalog-router {
+  padding-top: 25px;
+  display: flex;
+  align-items: center;
+}
+
+.catalog-router span {
+  color: #e03824;
+}
+
+.catalog-router .gt-sign {
+  padding-inline: 10px;
+}
+/* -----catalog-head-----------------------------*/
+.catalog-head {
+  padding-top: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.catalog-head .product-search input{
+width: 230px;
+padding: 5px 8px;
+border: 1px solid #e037244f;
+border-radius: 8px;
+}
+/* ------product card------------- */
+.catalog-content {
+  padding-bottom: 60px;
+}
+.catalog-content .product-cards {
+  margin-top: 25px;
+  width: 100%;
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+
+.product-card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  transition: transform 0.2s ease;
+  flex-basis: calc(33.33% - 30px);
+}
+
+/* Loading and error states */
+.loading-spinner,
+.no-results {
+  padding: 40px 0;
+}
+
+/*----------Filter-sidebar------------------------------ */
+.filter-sidebar {
+  position: sticky;
+  top: 20px;
+  max-height: calc(100vh - 40px);
+  overflow-y: auto;
+}
+
+.catagory-options {
+  padding-top: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.catagory-options input[type="checkbox"] {
+  cursor: pointer;
+}
+
+.catagory-options label {
+  cursor: pointer;
+  user-select: none;
+}
+
+.catalog-filters-dropdown .panel-drop {
+  padding-top: 20px;
+}
+
+/* --------slider---------------- */
+.slider {
+  margin-top: 50px;
+  padding: 10px;
+}
+
+.price-range-display {
+  width: 100%;
+  text-align: center;
+  font-weight: 500;
+}
+
+/* Responsive styles */
+@media (max-width: 992px) {
+  .product-card-link {
+    flex-basis: calc(50% - 30px);
+  }
+}
+
+@media (max-width: 768px) {
+  .filter-sidebar {
+    position: relative;
+    margin-bottom: 30px;
+  }
+
+  .product-card-link {
+    flex-basis: calc(50% - 30px);
+  }
+}
+
+@media (max-width: 576px) {
+  .catalog-top-img {
+    height: 200px;
+  }
+
+  .product-card-link {
+    flex-basis: 100%;
+    margin-bottom: 15px;
+  }
+
+  .catalog-content .product-cards {
+    gap: 15px;
+  }
+}

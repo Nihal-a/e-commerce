@@ -1,0 +1,123 @@
+/* Footer Styles */
+.footer {
+  background-color: #e03824;
+  color: #fff;
+  padding-top: 40px;
+}
+
+/* Main Footer Content */
+.d-padding {
+  padding-bottom: 30px;
+}
+
+.footer h4,
+.footer h5 {
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.footer p {
+  margin-bottom: 12px;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* Newsletter Section */
+.footer-email {
+  margin-top: 20px;
+}
+
+.footer-email h5 {
+  margin-bottom: 10px;
+}
+
+.footer-email input {
+  padding: 6px;
+  width: 76%;
+  border-radius: 4px;
+  border: none;
+  margin-bottom: 10px;
+}
+
+.footer-email input:focus {
+  border: none;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.3);
+}
+
+.footer-email button {
+  background-color: #fff;
+  color: #e03824;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.footer-email button:hover {
+  background-color: #f8f8f8;
+  transform: translateY(-2px);
+}
+
+/* Footer Links */
+.footer-links p {
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.footer-links p:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+/* Social Media Section */
+.social-icons {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.social-icons a {
+  color: #fff;
+  font-size: 22px;
+  transition: transform 0.2s ease;
+}
+
+.social-icons a:hover {
+  transform: translateY(-3px);
+}
+
+/* Copyright Footer */
+.copyright-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 30px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.copyright-name {
+  display: flex;
+  align-items: center;
+}
+
+.brand-logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .footer-col {
+    margin-bottom: 25px;
+  }
+
+  .copyright-footer {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+}

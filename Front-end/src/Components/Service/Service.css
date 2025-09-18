@@ -1,0 +1,389 @@
+/* Services.css */
+
+/* ------------services-top-img-------------------------------- */
+.services-top-img {
+    height: 300px;
+    width: 100%;
+    margin-inline: auto;
+    border: 1px solid #f7e9daa5;
+    overflow: hidden;
+  }
+  .services-top-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+  }
+  .services-top-img:hover img {
+    transform: scale(1.05);
+  }
+  
+  /* --------services-top-router--------------------------------- */
+  .services-router {
+    padding-top: 25px;
+    display: flex;
+    align-items: center;
+  }
+  
+  .services-router span {
+    color: #e03824;
+  }
+  
+  .services-router .gt-sign {
+    padding-inline: 10px;
+  }
+  
+  /* -----services-head-----------------------------*/
+  .services-head {
+    padding-top: 25px;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  
+  .services-subtitle {
+    font-size: 18px;
+    color: #666;
+    margin-top: 15px;
+  }
+  
+  /* -----services-category-filter-------------------- */
+  .services-category-filter {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+  }
+  
+  .category-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+  
+  .category-btn {
+    padding: 8px 16px;
+    background-color: #f7e9da;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+  }
+  
+  .category-btn:hover {
+    background-color: #f0d8b9;
+  }
+  
+  .category-btn.active {
+    background-color: #e03824;
+    color: white;
+  }
+  
+  /* -----services-grid---------------------------- */
+  .services-content {
+    padding: 40px 0 60px;
+  }
+  
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 20px;
+  }
+  
+  .service-card {
+    border: 1px solid #eee;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: white;
+  }
+  
+  .service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  }
+  
+  .service-img {
+    height: 200px;
+    overflow: hidden;
+  }
+  
+  .service-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+  }
+  
+  .service-card:hover .service-img img {
+    transform: scale(1.1);
+  }
+  
+  .service-details {
+    padding: 20px;
+  }
+  
+  .service-details h3 {
+    margin-top: 0;
+    font-size: 20px;
+    color: #333;
+    margin-bottom: 10px;
+  }
+  
+  .service-description {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    height: 90px;
+    overflow: hidden;
+  }
+  
+  .service-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+  }
+  
+  .service-price {
+    font-weight: bold;
+    color: #e03824;
+    margin: 0;
+  }
+  
+  .enquire-btn {
+    background-color: #e03824;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .enquire-btn:hover {
+    background-color: #c62e1c;
+  }
+  
+  /* -----service-process---------------------------- */
+  .service-process {
+    background-color: #f9f9f9;
+    padding: 60px 0;
+  }
+  
+  .service-process-header {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  
+  .service-process-header h2 {
+    color: #333;
+    margin-bottom: 10px;
+  }
+  
+  .service-process-header p {
+    color: #666;
+  }
+  
+  .process-steps {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  
+  .process-step {
+    flex: 1;
+    min-width: 200px;
+    text-align: center;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    position: relative;
+  }
+  
+  .step-number {
+    width: 40px;
+    height: 40px;
+    background-color: #e03824;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 18px;
+    margin: 0 auto 15px;
+  }
+  
+  .process-step h3 {
+    margin-bottom: 10px;
+    color: #333;
+  }
+  
+  .process-step p {
+    color: #666;
+    font-size: 14px;
+  }
+  
+  /* -----testimonials---------------------------- */
+  .testimonials {
+    padding: 60px 0;
+  }
+  
+  .testimonials-header {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  
+  .testimonials-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+  }
+  
+  .testimonial-card {
+    flex: 1;
+    min-width: 280px;
+    max-width: 350px;
+    padding: 25px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    position: relative;
+  }
+  
+  .quote-icon {
+    font-size: 24px;
+    color: #e03824;
+    opacity: 0.5;
+    margin-bottom: 15px;
+  }
+  
+  .testimonial-text {
+    font-style: italic;
+    color: #333;
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+  
+  .client-info {
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+  }
+  
+  .client-name {
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 5px;
+  }
+  
+  .client-event {
+    color: #666;
+    font-size: 14px;
+  }
+  
+  /* -----cta-section---------------------------- */
+  .cta-section {
+    background-color: #e03824;
+    color: white;
+    padding: 60px 0;
+    text-align: center;
+  }
+  
+  .cta-content h2 {
+    margin-bottom: 15px;
+  }
+  
+  .cta-content p {
+    margin-bottom: 25px;
+    font-size: 18px;
+  }
+  
+  .cta-btn {
+    background-color: white;
+    color: #e03824;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .cta-btn:hover {
+    background-color: #f9f9f9;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Loading spinner */
+  .loading-spinner {
+    padding: 50px 0;
+  }
+  
+  /* Responsive Styles */
+  @media (max-width: 992px) {
+    .process-steps {
+      flex-wrap: wrap;
+    }
+    
+    .process-step {
+      flex-basis: calc(50% - 20px);
+      margin-bottom: 20px;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .services-top-img {
+      height: 200px;
+    }
+    
+    .services-grid {
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    }
+    
+    .testimonials-grid {
+      flex-direction: column;
+      align-items: center;
+    }
+    
+    .testimonial-card {
+      width: 100%;
+      max-width: 100%;
+    }
+  }
+  
+  @media (max-width: 576px) {
+    .services-top-img {
+      height: 150px;
+    }
+    
+    .process-step {
+      flex-basis: 100%;
+    }
+    
+    .category-buttons {
+      flex-direction: column;
+      width: 100%;
+    }
+    
+    .category-btn {
+      width: 100%;
+    }
+    
+    .service-footer {
+      flex-direction: column;
+      gap: 15px;
+    }
+    
+    .enquire-btn {
+      width: 100%;
+    }
+  }

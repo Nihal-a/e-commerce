@@ -1,0 +1,261 @@
+/* -------------------------------------------------------side-bar--------------------------------------------------------------------------------------- */
+
+.admin-home-section {
+  height: 100vh;
+}
+.admin-main-div,
+.sidebar,
+.admin-main-div .row {
+  height: 100%;
+}
+.sidebar {
+  background-color: #e03724;
+  color: white;
+  padding-right: 0px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+}
+.sidebar-selections {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  /* justify-content: space-between; */
+}
+.sidebar-selections h6:hover {
+  cursor: pointer;
+}
+.sidebar-selections a {
+  text-decoration: none;
+  color: white;
+}
+.row-line {
+  width: 100%;
+  height: 1px;
+  background-color: rgb(255, 255, 255);
+  margin-block: 25px;
+}
+.admin-logout {
+  padding-bottom: 30px;
+}
+.nav-select.active .nav-item {
+  color: rgba(142, 142, 142, 0.778);
+}
+/* ----------------------------common--------------------------------------------------------------------------------------------------- */
+.admin-layout {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.full-input {
+  width: 100%;
+  height: 40px;
+  border-radius: 6px;
+  padding-inline: 15px;
+  border: 1px solid rgba(0, 0, 0, 0.23);
+}
+
+.file-input {
+  width: 100%;
+  border: 1px solid rgba(0, 0, 0, 0.23);
+}
+
+.des-input {
+  width: 100%;
+  height: 100px;
+  border-radius: 6px;
+  padding-inline: 15px;
+  border: 1px solid rgba(0, 0, 0, 0.23);
+}
+
+.heading {
+  padding-top: 19px;
+  padding-left: 25px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.addbutton {
+  padding-right: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.addbutton a {
+  text-decoration: none;
+  color: black;
+}
+.align {
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 20px;
+}
+
+.delete,
+.edit {
+  cursor: pointer;
+}
+
+.insight-card {
+  border: 1px solid black;
+  width: 400px;
+  height: 200px;
+  border-radius: 10px;
+  background-color: rgb(34, 34, 34);
+}
+
+.cus-button {
+  width: 140px;
+  height: 40px;
+  border: 1px solid rgb(0, 0, 0);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+}
+.cus-button h6 {
+  margin: 0;
+}
+.cus-button i {
+  font-size: larger;
+}
+.cus-button:hover {
+  cursor: pointer;
+}
+
+.table_img_preview {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  cursor: pointer;
+}
+
+/* -------------------------Home--------------------------------------------------------------------------- */
+.overall {
+  display: flex;
+  padding-block: 30px;
+  justify-content: space-evenly;
+  color: white;
+}
+
+/* -----------------------product-------------------------------------------------- */
+.top-sec {
+  display: flex;
+  justify-content: space-between;
+}
+
+.addproduct-main-div,
+.add-product-form {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.product-table {
+  padding-top: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.product-table table {
+  width: 95%;
+}
+
+.product-table table th {
+  padding-left: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgb(142, 142, 142);
+}
+.product-table table td {
+  padding-block: 5px;
+  padding-left: 20px;
+  font-size: medium;
+  font-weight: 600;
+}
+
+.product-table tr:nth-child(even) {
+  background-color: #e03824;
+  color: #ffffff;
+}
+.image_preview {
+  width: 100%;
+  /* height: 200px; */
+  padding-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.image_preview img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.main_image_preview_card,
+.more_image_preview_card {
+  position: relative;
+}
+
+.main_image_preview_card i,
+.more_image_preview_card i {
+  position: absolute;
+  top: 0px;
+  right: 0px;
+  cursor: pointer;
+}
+.main_image_preview_card img {
+  width: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+.image_preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.add-product-stock .stock-button {
+  border: 1px solid black;
+  width: 30px;
+  border-radius: 6px;
+  background-color: white;
+}
+.add-product-stock .stock-change-div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+  padding: 10px;
+}
+.add-product-stock .stock-change-div h6 {
+  margin: 0px;
+}
+
+/* -----------------------------Catagory----------------------------------------------------- */
+
+/* --------------------------------Show more images----------------------------------------------------------------- */
+.showmore_images img {
+  width: 120px;
+  height: 120px;
+}
+.showmore_images .remove-button {
+  position: absolute;
+  top: 0;
+  right: 0;
+  border: none;
+  background-color: rgba(0, 0, 0, 0);
+  color: rgb(0, 0, 0);
+}
+/* -------------------------for side bar and heading sticky purpose----------------- */

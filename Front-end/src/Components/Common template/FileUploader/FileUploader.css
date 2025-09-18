@@ -1,0 +1,16 @@
+.custom-file-upload {
+  /* display: inline-block; */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 120px;
+  border-radius: 6px;
+  padding-inline: 15px;
+  border: 2px dashed rgba(0, 0, 0, 0.23);
+  cursor: pointer;
+}
+.fileuploader input[type="file"] {
+  display: none;
+}
